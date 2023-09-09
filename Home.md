@@ -3,6 +3,6 @@
 ### Below our some redirections to important pages
 
 ## Pages:
-### > Link One
-### > Link Two
-### > Link Three
+### > [Joining](https://github.com/PandaOverlord791/pandapvp/wiki/Joining)
+### > [Gamemodes](https://github.com/PandaOverlord791/pandapvp/wiki/Gamemodes)
+### > [Commands](https://github.com/PandaOverlord791/pandapvp/wiki/Commands)
