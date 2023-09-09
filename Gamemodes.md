@@ -7,4 +7,5 @@
 ### > The Bridge
 ### > BotPvP
 ### > Parkour
+### > Sumo
 ### > Pot PvP
