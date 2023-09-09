@@ -1,1 +1,1 @@
-### [Website](pandapvp.zapto.org) [Discord](discord.gg/hSmtyNHhV4)
+### [Website](pandapvp.zapto.org) and [Discord](discord.gg/hSmtyNHhV4)
