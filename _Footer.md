@@ -1,1 +1,1 @@
-### [Website](pandapvp.zapto.org) and [Discord](discord.gg/hSmtyNHhV4) [Go Back](https://github.com/PandaOverlord791/pandapvp/wiki)
+### [Website](pandapvp.zapto.org) and [Discord](discord.gg/hSmtyNHhV4) or [Go Back](https://github.com/PandaOverlord791/pandapvp/wiki)
